@@ -1,0 +1,75 @@
+@import "tailwindcss";
+@import "react-big-calendar/lib/css/react-big-calendar.css";
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC",
+    "Hiragino Sans GB", "Microsoft YaHei", "Helvetica Neue", Helvetica, Arial,
+    sans-serif;
+  background: #f8fafb;
+  color: #2d3748;
+}
+
+/* react-big-calendar 自定义 */
+.rbc-calendar {
+  background: #fff;
+  border-radius: 12px;
+  padding: 16px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
+}
+
+.rbc-toolbar {
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.rbc-toolbar button {
+  color: #2d3748;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 6px 14px;
+  font-size: 14px;
+  font-weight: 500;
+  background: #fff;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.rbc-toolbar button:hover { background: #f0f4f8; }
+
+.rbc-toolbar button.rbc-active {
+  background: #7eb8c9;
+  color: #fff;
+  border-color: #7eb8c9;
+}
+
+.rbc-header {
+  padding: 10px 0;
+  font-weight: 600;
+  font-size: 13px;
+  color: #718096;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.rbc-event {
+  background: #7eb8c9;
+  border: none;
+  border-radius: 6px;
+  padding: 3px 6px;
+  font-size: 12px;
+  box-shadow: 0 1px 2px rgba(0,0,0,0.06);
+}
+
+.rbc-today { background-color: rgba(126,184,201,0.06); }
+.rbc-off-range-bg { background: #fafbfc; }
+
+.rbc-month-view, .rbc-time-view, .rbc-agenda-view {
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.rbc-month-row + .rbc-month-row,
+.rbc-day-bg + .rbc-day-bg,
+.rbc-time-content > * + * > * { border-color: #e2e8f0; }
+.rbc-timeslot-group { border-color: #e2e8f0; }
